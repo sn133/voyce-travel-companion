@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>VOYCE — Travel, understood</title>
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="brand"><span class="brand-icon">V</span><div><strong>VOYCE</strong><small>TRAVEL, UNDERSTOOD</small></div></div>
+      <span class="pill">VOICE-FIRST TRAVEL ASSISTANT</span>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">YOUR TRAVEL COMPANION</p>
+      <h1>Lost in translation?<br><em>Find your voice.</em></h1>
+      <p class="intro">Speak naturally. Understand announcements. Communicate with confidence wherever you travel.</p>
+    </section>
+
+    <section class="panel">
+      <div class="language-row">
+        <label>YOUR LANGUAGE
+          <select id="sourceLang">
+            <option value="en-IN">English</option>
+            <option value="hi-IN">Hindi</option>
+          </select>
+        </label>
+        <span class="swap">↔</span>
+        <label>LOCAL LANGUAGE
+          <select id="targetLang">
+            <option value="fr-FR">French</option>
+            <option value="es-ES">Spanish</option>
+            <option value="de-DE">German</option>
+            <option value="ja-JP">Japanese</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="mic-wrap">
+        <button id="micButton" class="mic" aria-label="Start speaking"><span>🎙</span></button>
+        <p id="micStatus">Tap the microphone and speak</p>
+        <small>Try: “Where is platform two?”</small>
+      </div>
+
+      <div class="transcript">
+        <div class="section-head"><span>YOU SAID</span><span class="live-dot"></span></div>
+        <p id="heardText" class="placeholder">Your spoken words will appear here…</p>
+      </div>
+      <div class="translation">
+        <div class="section-head"><span>VOYCE TRANSLATION</span><button id="speakButton" class="text-button">▶ Listen</button></div>
+        <p id="translatedText" class="placeholder">Your translated phrase will appear here…</p>
+      </div>
+      <p id="notice" class="notice">Demo mode: common travel phrases are translated using a built-in sample phrasebook. For live AI translation, connect a translation service.</p>
+    </section>
+
+    <section class="quick">
+      <div class="quick-heading"><div><p class="eyebrow">QUICK HELP</p><h2>Common travel moments</h2></div><span>ONE TAP PHRASES</span></div>
+      <div class="phrase-grid">
+        <button class="phrase" data-phrase="Where is the train platform?"><span>🚆</span><b>Find my platform</b><small>Ask for directions</small></button>
+        <button class="phrase" data-phrase="Is my train delayed or cancelled?"><span>⏰</span><b>Train disruption</b><small>Check a delay</small></button>
+        <button class="phrase" data-phrase="Could you please help me?"><span>🙋</span><b>Ask for help</b><small>Speak to staff</small></button>
+        <button class="phrase" data-phrase="Where is the nearest exit?"><span>📍</span><b>Find the exit</b><small>Get your bearings</small></button>
+      </div>
+    </section>
+    <footer>VOYCE · Prototype for international travellers · No account required</footer>
+  </main>
+  <script src="src/app.js"></script>
+</body>
+</html>
